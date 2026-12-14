@@ -1,0 +1,2434 @@
+ERROR - 2026-10-21 05:21:42 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in C:\project-ci4\codeigniter4-framework-67ead89\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\project-ci4\codeigniter4-framework-67ead89\app\Controllers\Auth.php(17): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(974): App\Controllers\Auth->login_process()
+#6 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#7 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\project-ci4\codeigniter4-framework-67ead89\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\project-ci4\codeigniter4-framework-67ead89\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\project-ci4\codeigniter4-framework-67ead89\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\project-ci4\codeigniter4-framework-67ead89\system\rewrite.php(44): require_once('C:\\project-ci4\\...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in C:\project-ci4\codeigniter4-framework-67ead89\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\project-ci4\codeigniter4-framework-67ead89\app\Controllers\Auth.php(17): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(974): App\Controllers\Auth->login_process()
+#5 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#6 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\project-ci4\codeigniter4-framework-67ead89\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\project-ci4\codeigniter4-framework-67ead89\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\project-ci4\codeigniter4-framework-67ead89\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\project-ci4\codeigniter4-framework-67ead89\system\rewrite.php(44): require_once('C:\\project-ci4\\...')
+#11 {main}
+CRITICAL - 2026-10-21 05:21:42 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: NO)
+[Method: POST, Route: auth/login_process]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `users`
+WHERE `username` = :username:
+AND `password` = :password:', [...], false)
+ 3 APPPATH\Controllers\Auth.php(17): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Auth->login_process()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+ERROR - 2026-10-21 05:21:51 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in C:\project-ci4\codeigniter4-framework-67ead89\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\project-ci4\codeigniter4-framework-67ead89\app\Controllers\Auth.php(17): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(974): App\Controllers\Auth->login_process()
+#6 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#7 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\project-ci4\codeigniter4-framework-67ead89\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\project-ci4\codeigniter4-framework-67ead89\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\project-ci4\codeigniter4-framework-67ead89\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\project-ci4\codeigniter4-framework-67ead89\system\rewrite.php(44): require_once('C:\\project-ci4\\...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in C:\project-ci4\codeigniter4-framework-67ead89\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\project-ci4\codeigniter4-framework-67ead89\app\Controllers\Auth.php(17): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(974): App\Controllers\Auth->login_process()
+#5 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#6 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\project-ci4\codeigniter4-framework-67ead89\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\project-ci4\codeigniter4-framework-67ead89\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\project-ci4\codeigniter4-framework-67ead89\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\project-ci4\codeigniter4-framework-67ead89\system\rewrite.php(44): require_once('C:\\project-ci4\\...')
+#11 {main}
+CRITICAL - 2026-10-21 05:21:51 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: NO)
+[Method: POST, Route: auth/login_process]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `users`
+WHERE `username` = :username:
+AND `password` = :password:', [...], false)
+ 3 APPPATH\Controllers\Auth.php(17): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Auth->login_process()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+ERROR - 2026-10-21 05:23:45 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in C:\project-ci4\codeigniter4-framework-67ead89\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\project-ci4\codeigniter4-framework-67ead89\app\Controllers\Auth.php(17): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(974): App\Controllers\Auth->login_process()
+#6 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#7 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\project-ci4\codeigniter4-framework-67ead89\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\project-ci4\codeigniter4-framework-67ead89\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\project-ci4\codeigniter4-framework-67ead89\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\project-ci4\codeigniter4-framework-67ead89\system\rewrite.php(44): require_once('C:\\project-ci4\\...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in C:\project-ci4\codeigniter4-framework-67ead89\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\project-ci4\codeigniter4-framework-67ead89\app\Controllers\Auth.php(17): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(974): App\Controllers\Auth->login_process()
+#5 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#6 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\project-ci4\codeigniter4-framework-67ead89\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\project-ci4\codeigniter4-framework-67ead89\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\project-ci4\codeigniter4-framework-67ead89\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\project-ci4\codeigniter4-framework-67ead89\system\rewrite.php(44): require_once('C:\\project-ci4\\...')
+#11 {main}
+CRITICAL - 2026-10-21 05:23:45 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: NO)
+[Method: POST, Route: auth/login_process]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `users`
+WHERE `username` = :username:
+AND `password` = :password:', [...], false)
+ 3 APPPATH\Controllers\Auth.php(17): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Auth->login_process()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+ERROR - 2026-10-21 05:24:15 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in C:\project-ci4\codeigniter4-framework-67ead89\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\project-ci4\codeigniter4-framework-67ead89\app\Controllers\Auth.php(17): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(974): App\Controllers\Auth->login_process()
+#6 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#7 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\project-ci4\codeigniter4-framework-67ead89\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\project-ci4\codeigniter4-framework-67ead89\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\project-ci4\codeigniter4-framework-67ead89\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\project-ci4\codeigniter4-framework-67ead89\system\rewrite.php(44): require_once('C:\\project-ci4\\...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in C:\project-ci4\codeigniter4-framework-67ead89\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\project-ci4\codeigniter4-framework-67ead89\app\Controllers\Auth.php(17): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(974): App\Controllers\Auth->login_process()
+#5 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#6 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\project-ci4\codeigniter4-framework-67ead89\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\project-ci4\codeigniter4-framework-67ead89\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\project-ci4\codeigniter4-framework-67ead89\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\project-ci4\codeigniter4-framework-67ead89\system\rewrite.php(44): require_once('C:\\project-ci4\\...')
+#11 {main}
+CRITICAL - 2026-10-21 05:24:15 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: NO)
+[Method: POST, Route: auth/login_process]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `users`
+WHERE `username` = :username:
+AND `password` = :password:', [...], false)
+ 3 APPPATH\Controllers\Auth.php(17): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Auth->login_process()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+ERROR - 2026-10-21 05:26:22 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in C:\project-ci4\codeigniter4-framework-67ead89\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\project-ci4\codeigniter4-framework-67ead89\app\Controllers\Auth.php(17): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(974): App\Controllers\Auth->login_process()
+#6 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#7 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\project-ci4\codeigniter4-framework-67ead89\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\project-ci4\codeigniter4-framework-67ead89\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\project-ci4\codeigniter4-framework-67ead89\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\project-ci4\codeigniter4-framework-67ead89\system\rewrite.php(44): require_once('C:\\project-ci4\\...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in C:\project-ci4\codeigniter4-framework-67ead89\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\project-ci4\codeigniter4-framework-67ead89\app\Controllers\Auth.php(17): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(974): App\Controllers\Auth->login_process()
+#5 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#6 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\project-ci4\codeigniter4-framework-67ead89\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\project-ci4\codeigniter4-framework-67ead89\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\project-ci4\codeigniter4-framework-67ead89\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\project-ci4\codeigniter4-framework-67ead89\system\rewrite.php(44): require_once('C:\\project-ci4\\...')
+#11 {main}
+CRITICAL - 2026-10-21 05:26:22 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: NO)
+[Method: POST, Route: auth/login_process]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `users`
+WHERE `username` = :username:
+AND `password` = :password:', [...], false)
+ 3 APPPATH\Controllers\Auth.php(17): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Auth->login_process()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+ERROR - 2026-10-21 05:26:39 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in C:\project-ci4\codeigniter4-framework-67ead89\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\project-ci4\codeigniter4-framework-67ead89\app\Controllers\Auth.php(17): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(974): App\Controllers\Auth->login_process()
+#6 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#7 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\project-ci4\codeigniter4-framework-67ead89\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\project-ci4\codeigniter4-framework-67ead89\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\project-ci4\codeigniter4-framework-67ead89\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\project-ci4\codeigniter4-framework-67ead89\system\rewrite.php(44): require_once('C:\\project-ci4\\...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in C:\project-ci4\codeigniter4-framework-67ead89\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\project-ci4\codeigniter4-framework-67ead89\app\Controllers\Auth.php(17): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(974): App\Controllers\Auth->login_process()
+#5 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#6 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\project-ci4\codeigniter4-framework-67ead89\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\project-ci4\codeigniter4-framework-67ead89\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\project-ci4\codeigniter4-framework-67ead89\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\project-ci4\codeigniter4-framework-67ead89\system\rewrite.php(44): require_once('C:\\project-ci4\\...')
+#11 {main}
+CRITICAL - 2026-10-21 05:26:39 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: NO)
+[Method: POST, Route: auth/login_process]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `users`
+WHERE `username` = :username:
+AND `password` = :password:', [...], false)
+ 3 APPPATH\Controllers\Auth.php(17): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Auth->login_process()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+ERROR - 2026-10-21 05:27:35 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in C:\project-ci4\codeigniter4-framework-67ead89\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\project-ci4\codeigniter4-framework-67ead89\app\Controllers\Auth.php(17): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(974): App\Controllers\Auth->login_process()
+#6 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#7 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\project-ci4\codeigniter4-framework-67ead89\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\project-ci4\codeigniter4-framework-67ead89\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\project-ci4\codeigniter4-framework-67ead89\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\project-ci4\codeigniter4-framework-67ead89\system\rewrite.php(44): require_once('C:\\project-ci4\\...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in C:\project-ci4\codeigniter4-framework-67ead89\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\project-ci4\codeigniter4-framework-67ead89\app\Controllers\Auth.php(17): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(974): App\Controllers\Auth->login_process()
+#5 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#6 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\project-ci4\codeigniter4-framework-67ead89\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\project-ci4\codeigniter4-framework-67ead89\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\project-ci4\codeigniter4-framework-67ead89\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\project-ci4\codeigniter4-framework-67ead89\system\rewrite.php(44): require_once('C:\\project-ci4\\...')
+#11 {main}
+CRITICAL - 2026-10-21 05:27:35 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: NO)
+[Method: POST, Route: auth/login_process]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `users`
+WHERE `username` = :username:
+AND `password` = :password:', [...], false)
+ 3 APPPATH\Controllers\Auth.php(17): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Auth->login_process()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+DEBUG - 2026-10-21 05:30:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-10-21 05:30:08 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in C:\project-ci4\codeigniter4-framework-67ead89\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db_ci4', 3306, '', 0)
+#1 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\project-ci4\codeigniter4-framework-67ead89\app\Controllers\Auth.php(17): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(974): App\Controllers\Auth->login_process()
+#6 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#7 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\project-ci4\codeigniter4-framework-67ead89\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\project-ci4\codeigniter4-framework-67ead89\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\project-ci4\codeigniter4-framework-67ead89\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\project-ci4\codeigniter4-framework-67ead89\system\rewrite.php(44): require_once('C:\\project-ci4\\...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: NO) in C:\project-ci4\codeigniter4-framework-67ead89\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\project-ci4\codeigniter4-framework-67ead89\system\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\project-ci4\codeigniter4-framework-67ead89\app\Controllers\Auth.php(17): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(974): App\Controllers\Auth->login_process()
+#5 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#6 C:\project-ci4\codeigniter4-framework-67ead89\system\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\project-ci4\codeigniter4-framework-67ead89\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\project-ci4\codeigniter4-framework-67ead89\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\project-ci4\codeigniter4-framework-67ead89\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 C:\project-ci4\codeigniter4-framework-67ead89\system\rewrite.php(44): require_once('C:\\project-ci4\\...')
+#11 {main}
+CRITICAL - 2026-10-21 05:30:08 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: NO)
+[Method: POST, Route: auth/login_process]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1659): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `users`
+WHERE `username` = :username:
+AND `password` = :password:', [...], false)
+ 3 APPPATH\Controllers\Auth.php(17): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Auth->login_process()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+DEBUG - 2026-10-21 05:32:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-10-21 05:32:09 --> Unknown column 'p.kode_registrasi' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 4 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:32:09 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'p.kode_registrasi' in 'field list'
+[Method: GET, Route: dashboard]
+in SYSTEMPATH\Database\BaseConnection.php on line 863.
+ 1 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 2 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 4 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:32:09 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'p.kode_registrasi' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 2 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 3 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:32:09 --> [Caused by] mysqli_sql_exception: Unknown column 'p.kode_registrasi' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 4 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+DEBUG - 2026-10-21 05:33:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-10-21 05:33:30 --> Unknown column 'p.kode_registrasi' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 4 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:33:30 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'p.kode_registrasi' in 'field list'
+[Method: GET, Route: dashboard]
+in SYSTEMPATH\Database\BaseConnection.php on line 863.
+ 1 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 2 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 4 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:33:30 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'p.kode_registrasi' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 2 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 3 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:33:30 --> [Caused by] mysqli_sql_exception: Unknown column 'p.kode_registrasi' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 4 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+DEBUG - 2026-10-21 05:34:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-10-21 05:34:27 --> Unknown column 'p.kode_registrasi' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 4 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:34:27 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'p.kode_registrasi' in 'field list'
+[Method: GET, Route: dashboard]
+in SYSTEMPATH\Database\BaseConnection.php on line 863.
+ 1 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 2 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 4 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:34:27 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'p.kode_registrasi' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 2 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 3 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:34:27 --> [Caused by] mysqli_sql_exception: Unknown column 'p.kode_registrasi' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 4 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+ERROR - 2026-10-21 05:39:02 --> Table 'db_ci4.transaksi_detail' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 4 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:39:02 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'db_ci4.transaksi_detail' doesn't exist
+[Method: GET, Route: dashboard]
+in SYSTEMPATH\Database\BaseConnection.php on line 863.
+ 1 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 2 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 4 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:39:02 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'db_ci4.transaksi_detail' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 2 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 3 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:39:02 --> [Caused by] mysqli_sql_exception: Table 'db_ci4.transaksi_detail' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 4 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+ERROR - 2026-10-21 05:39:03 --> Table 'db_ci4.transaksi_detail' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 4 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:39:03 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'db_ci4.transaksi_detail' doesn't exist
+[Method: GET, Route: dashboard]
+in SYSTEMPATH\Database\BaseConnection.php on line 863.
+ 1 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 2 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 4 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:39:03 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'db_ci4.transaksi_detail' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 2 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 3 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:39:03 --> [Caused by] mysqli_sql_exception: Table 'db_ci4.transaksi_detail' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 4 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+ERROR - 2026-10-21 05:39:04 --> Table 'db_ci4.transaksi_detail' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 4 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:39:04 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'db_ci4.transaksi_detail' doesn't exist
+[Method: GET, Route: dashboard]
+in SYSTEMPATH\Database\BaseConnection.php on line 863.
+ 1 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 2 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 4 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:39:04 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'db_ci4.transaksi_detail' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 2 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 3 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:39:04 --> [Caused by] mysqli_sql_exception: Table 'db_ci4.transaksi_detail' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 4 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+ERROR - 2026-10-21 05:39:04 --> Table 'db_ci4.transaksi_detail' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 4 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:39:04 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'db_ci4.transaksi_detail' doesn't exist
+[Method: GET, Route: dashboard]
+in SYSTEMPATH\Database\BaseConnection.php on line 863.
+ 1 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 2 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 4 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:39:04 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'db_ci4.transaksi_detail' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 2 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 3 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:39:04 --> [Caused by] mysqli_sql_exception: Table 'db_ci4.transaksi_detail' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 4 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+ERROR - 2026-10-21 05:39:04 --> Table 'db_ci4.transaksi_detail' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 4 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:39:04 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'db_ci4.transaksi_detail' doesn't exist
+[Method: GET, Route: dashboard]
+in SYSTEMPATH\Database\BaseConnection.php on line 863.
+ 1 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 2 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 4 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:39:04 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'db_ci4.transaksi_detail' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 2 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 3 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:39:04 --> [Caused by] mysqli_sql_exception: Table 'db_ci4.transaksi_detail' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 4 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+DEBUG - 2026-10-21 05:39:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-10-21 05:39:09 --> Table 'db_ci4.transaksi_detail' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 4 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:39:09 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'db_ci4.transaksi_detail' doesn't exist
+[Method: GET, Route: dashboard]
+in SYSTEMPATH\Database\BaseConnection.php on line 863.
+ 1 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 2 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 4 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:39:09 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'db_ci4.transaksi_detail' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 2 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 3 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:39:09 --> [Caused by] mysqli_sql_exception: Table 'db_ci4.transaksi_detail' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 4 APPPATH\Controllers\Dashboard.php(17): CodeIgniter\Database\BaseConnection->query('
+            SELECT p.kode_registrasi, p.tipe_pesawat, COALESCE(SUM(td.subtotal), 0) as total_pengeluaran
+            FROM pesawat p
+            LEFT JOIN nota_header nh ON p.id_pesawat = nh.id_pesawat
+            LEFT JOIN transaksi_detail td ON nh.id_nota = td.id_nota
+            GROUP BY p.id_pesawat
+        ')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+ERROR - 2026-10-21 05:40:21 --> Unknown column 'nh.no_nota' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 4 APPPATH\Controllers\Dashboard.php(26): CodeIgniter\Database\BaseConnection->query('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:40:21 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'nh.no_nota' in 'field list'
+[Method: GET, Route: dashboard]
+in SYSTEMPATH\Database\BaseConnection.php on line 863.
+ 1 APPPATH\Controllers\Dashboard.php(26): CodeIgniter\Database\BaseConnection->query('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 2 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 4 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:40:21 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'nh.no_nota' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 2 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 3 APPPATH\Controllers\Dashboard.php(26): CodeIgniter\Database\BaseConnection->query('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:40:21 --> [Caused by] mysqli_sql_exception: Unknown column 'nh.no_nota' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 4 APPPATH\Controllers\Dashboard.php(26): CodeIgniter\Database\BaseConnection->query('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+ERROR - 2026-10-21 05:40:22 --> Unknown column 'nh.no_nota' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 4 APPPATH\Controllers\Dashboard.php(26): CodeIgniter\Database\BaseConnection->query('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:40:22 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'nh.no_nota' in 'field list'
+[Method: GET, Route: dashboard]
+in SYSTEMPATH\Database\BaseConnection.php on line 863.
+ 1 APPPATH\Controllers\Dashboard.php(26): CodeIgniter\Database\BaseConnection->query('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 2 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 4 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:40:22 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'nh.no_nota' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 2 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 3 APPPATH\Controllers\Dashboard.php(26): CodeIgniter\Database\BaseConnection->query('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:40:22 --> [Caused by] mysqli_sql_exception: Unknown column 'nh.no_nota' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 4 APPPATH\Controllers\Dashboard.php(26): CodeIgniter\Database\BaseConnection->query('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+ERROR - 2026-10-21 05:41:37 --> Unknown column 'nh.no_nota' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 4 APPPATH\Controllers\Dashboard.php(26): CodeIgniter\Database\BaseConnection->query('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:41:37 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'nh.no_nota' in 'field list'
+[Method: GET, Route: dashboard]
+in SYSTEMPATH\Database\BaseConnection.php on line 863.
+ 1 APPPATH\Controllers\Dashboard.php(26): CodeIgniter\Database\BaseConnection->query('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 2 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 4 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:41:37 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'nh.no_nota' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 2 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 3 APPPATH\Controllers\Dashboard.php(26): CodeIgniter\Database\BaseConnection->query('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:41:37 --> [Caused by] mysqli_sql_exception: Unknown column 'nh.no_nota' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 4 APPPATH\Controllers\Dashboard.php(26): CodeIgniter\Database\BaseConnection->query('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+DEBUG - 2026-10-21 05:42:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 05:42:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-10-21 05:42:24 --> Unknown column 'nh.no_nota' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 4 APPPATH\Controllers\Dashboard.php(26): CodeIgniter\Database\BaseConnection->query('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:42:24 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'nh.no_nota' in 'field list'
+[Method: GET, Route: dashboard]
+in SYSTEMPATH\Database\BaseConnection.php on line 863.
+ 1 APPPATH\Controllers\Dashboard.php(26): CodeIgniter\Database\BaseConnection->query('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 2 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 3 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 4 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:42:24 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'nh.no_nota' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 2 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 3 APPPATH\Controllers\Dashboard.php(26): CodeIgniter\Database\BaseConnection->query('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:42:24 --> [Caused by] mysqli_sql_exception: Unknown column 'nh.no_nota' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 4 APPPATH\Controllers\Dashboard.php(26): CodeIgniter\Database\BaseConnection->query('
+            SELECT nh.no_nota, nh.tanggal_nota, p.kode_registrasi, ip.nama_item, ip.kategori, td.jumlah, td.harga_satuan, td.subtotal
+            FROM transaksi_detail td
+            JOIN nota_header nh ON td.id_nota = nh.id_nota
+            JOIN pesawat p ON nh.id_pesawat = p.id_pesawat
+            JOIN item_pengeluaran ip ON td.id_item = ip.id_item
+            ORDER BY nh.tanggal_nota DESC
+            LIMIT 10
+        ')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:45:56 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "dashboard_yajasi.php"
+[Method: GET, Route: dashboard]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('dashboard_yajasi.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('dashboard_yajasi', [], true)
+ 3 APPPATH\Controllers\Dashboard.php(42): view('dashboard_yajasi', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:45:56 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "dashboard_yajasi.php"
+[Method: GET, Route: dashboard]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('dashboard_yajasi.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('dashboard_yajasi', [], true)
+ 3 APPPATH\Controllers\Dashboard.php(42): view('dashboard_yajasi', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:45:56 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "dashboard_yajasi.php"
+[Method: GET, Route: dashboard]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('dashboard_yajasi.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('dashboard_yajasi', [], true)
+ 3 APPPATH\Controllers\Dashboard.php(42): view('dashboard_yajasi', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:45:57 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "dashboard_yajasi.php"
+[Method: GET, Route: dashboard]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('dashboard_yajasi.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('dashboard_yajasi', [], true)
+ 3 APPPATH\Controllers\Dashboard.php(42): view('dashboard_yajasi', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:45:57 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "dashboard_yajasi.php"
+[Method: GET, Route: dashboard]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('dashboard_yajasi.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('dashboard_yajasi', [], true)
+ 3 APPPATH\Controllers\Dashboard.php(42): view('dashboard_yajasi', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:45:57 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "dashboard_yajasi.php"
+[Method: GET, Route: dashboard]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('dashboard_yajasi.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('dashboard_yajasi', [], true)
+ 3 APPPATH\Controllers\Dashboard.php(42): view('dashboard_yajasi', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:45:57 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "dashboard_yajasi.php"
+[Method: GET, Route: dashboard]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('dashboard_yajasi.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('dashboard_yajasi', [], true)
+ 3 APPPATH\Controllers\Dashboard.php(42): view('dashboard_yajasi', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:45:58 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "dashboard_yajasi.php"
+[Method: GET, Route: dashboard]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('dashboard_yajasi.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('dashboard_yajasi', [], true)
+ 3 APPPATH\Controllers\Dashboard.php(42): view('dashboard_yajasi', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:45:59 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "dashboard_yajasi.php"
+[Method: GET, Route: dashboard]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('dashboard_yajasi.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('dashboard_yajasi', [], true)
+ 3 APPPATH\Controllers\Dashboard.php(42): view('dashboard_yajasi', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:47:23 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "dashboard_yajasi.php"
+[Method: GET, Route: dashboard]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('dashboard_yajasi.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('dashboard_yajasi', [], true)
+ 3 APPPATH\Controllers\Dashboard.php(42): view('dashboard_yajasi', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:47:23 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "dashboard_yajasi.php"
+[Method: GET, Route: dashboard]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('dashboard_yajasi.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('dashboard_yajasi', [], true)
+ 3 APPPATH\Controllers\Dashboard.php(42): view('dashboard_yajasi', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:47:24 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "dashboard_yajasi.php"
+[Method: GET, Route: dashboard]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('dashboard_yajasi.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('dashboard_yajasi', [], true)
+ 3 APPPATH\Controllers\Dashboard.php(42): view('dashboard_yajasi', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:47:24 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "dashboard_yajasi.php"
+[Method: GET, Route: dashboard]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('dashboard_yajasi.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('dashboard_yajasi', [], true)
+ 3 APPPATH\Controllers\Dashboard.php(42): view('dashboard_yajasi', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 05:47:24 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "dashboard_yajasi.php"
+[Method: GET, Route: dashboard]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('dashboard_yajasi.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('dashboard_yajasi', [], true)
+ 3 APPPATH\Controllers\Dashboard.php(42): view('dashboard_yajasi', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+DEBUG - 2026-10-21 06:47:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 06:49:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 06:56:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 06:57:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 06:58:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 06:59:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 06:59:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:00:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:00:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:00:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:02:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:07:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:07:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:08:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:08:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:09:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:11:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:12:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:12:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:12:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:12:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:17:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:17:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:17:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:17:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:17:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:19:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:25:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:26:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:27:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:27:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:27:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:27:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:27:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:30:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:30:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:30:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:30:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:30:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:30:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:31:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:31:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:31:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:31:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:31:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:31:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:32:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:32:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:32:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:32:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:32:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:32:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:32:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:32:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:32:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:33:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:33:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 07:34:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 12:12:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 12:12:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 12:13:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 12:13:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 12:13:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 12:13:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 12:13:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 12:14:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 12:15:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 12:15:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 12:15:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 12:15:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 23:45:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 23:45:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 23:45:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 23:45:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 23:45:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 23:45:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 23:45:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 23:46:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 23:46:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 23:46:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 23:46:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 23:47:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 23:47:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 23:51:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 23:52:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 23:52:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 23:52:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-10-21 23:54:30 --> Column 'id_item' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `transaksi_detail` (`id_nota`, `id_item`, `jumlah`, `harga_satuan`, `subtotal`) VALUES (2, NULL, \'1\', \'3000000\', 3000000)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `transaksi_detail` (`id_nota`, `id_item`, `jumlah`, `harga_satuan`, `subtotal`) VALUES (2, NULL, \'1\', \'3000000\', 3000000)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `transaksi_detail` (`id_nota`, `id_item`, `jumlah`, `harga_satuan`, `subtotal`) VALUES (2, NULL, \'1\', \'3000000\', 3000000)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2355): CodeIgniter\Database\BaseConnection->query('INSERT INTO `transaksi_detail` (`id_nota`, `id_item`, `jumlah`, `harga_satuan`, `subtotal`) VALUES (:id_nota:, :id_item:, :jumlah:, :harga_satuan:, :subtotal:)', [...], false)
+ 5 APPPATH\Controllers\Dashboard.php(100): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->simpan_pengeluaran()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 23:54:30 --> CodeIgniter\Database\Exceptions\DatabaseException: Column 'id_item' cannot be null
+[Method: POST, Route: dashboard/simpan_pengeluaran]
+in SYSTEMPATH\Database\BaseConnection.php on line 863.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2355): CodeIgniter\Database\BaseConnection->query('INSERT INTO `transaksi_detail` (`id_nota`, `id_item`, `jumlah`, `harga_satuan`, `subtotal`) VALUES (:id_nota:, :id_item:, :jumlah:, :harga_satuan:, :subtotal:)', [...], false)
+ 2 APPPATH\Controllers\Dashboard.php(100): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->simpan_pengeluaran()
+ 4 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 5 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 23:54:30 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Column 'id_item' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `transaksi_detail` (`id_nota`, `id_item`, `jumlah`, `harga_satuan`, `subtotal`) VALUES (2, NULL, \'1\', \'3000000\', 3000000)')
+ 2 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `transaksi_detail` (`id_nota`, `id_item`, `jumlah`, `harga_satuan`, `subtotal`) VALUES (2, NULL, \'1\', \'3000000\', 3000000)')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2355): CodeIgniter\Database\BaseConnection->query('INSERT INTO `transaksi_detail` (`id_nota`, `id_item`, `jumlah`, `harga_satuan`, `subtotal`) VALUES (:id_nota:, :id_item:, :jumlah:, :harga_satuan:, :subtotal:)', [...], false)
+ 4 APPPATH\Controllers\Dashboard.php(100): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->simpan_pengeluaran()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 23:54:30 --> [Caused by] mysqli_sql_exception: Column 'id_item' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `transaksi_detail` (`id_nota`, `id_item`, `jumlah`, `harga_satuan`, `subtotal`) VALUES (2, NULL, \'1\', \'3000000\', 3000000)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `transaksi_detail` (`id_nota`, `id_item`, `jumlah`, `harga_satuan`, `subtotal`) VALUES (2, NULL, \'1\', \'3000000\', 3000000)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `transaksi_detail` (`id_nota`, `id_item`, `jumlah`, `harga_satuan`, `subtotal`) VALUES (2, NULL, \'1\', \'3000000\', 3000000)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2355): CodeIgniter\Database\BaseConnection->query('INSERT INTO `transaksi_detail` (`id_nota`, `id_item`, `jumlah`, `harga_satuan`, `subtotal`) VALUES (:id_nota:, :id_item:, :jumlah:, :harga_satuan:, :subtotal:)', [...], false)
+ 5 APPPATH\Controllers\Dashboard.php(100): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->simpan_pengeluaran()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+ERROR - 2026-10-21 23:54:36 --> Column 'id_item' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `transaksi_detail` (`id_nota`, `id_item`, `jumlah`, `harga_satuan`, `subtotal`) VALUES (3, NULL, \'1\', \'3000000\', 3000000)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `transaksi_detail` (`id_nota`, `id_item`, `jumlah`, `harga_satuan`, `subtotal`) VALUES (3, NULL, \'1\', \'3000000\', 3000000)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `transaksi_detail` (`id_nota`, `id_item`, `jumlah`, `harga_satuan`, `subtotal`) VALUES (3, NULL, \'1\', \'3000000\', 3000000)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2355): CodeIgniter\Database\BaseConnection->query('INSERT INTO `transaksi_detail` (`id_nota`, `id_item`, `jumlah`, `harga_satuan`, `subtotal`) VALUES (:id_nota:, :id_item:, :jumlah:, :harga_satuan:, :subtotal:)', [...], false)
+ 5 APPPATH\Controllers\Dashboard.php(100): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->simpan_pengeluaran()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 23:54:36 --> CodeIgniter\Database\Exceptions\DatabaseException: Column 'id_item' cannot be null
+[Method: POST, Route: dashboard/simpan_pengeluaran]
+in SYSTEMPATH\Database\BaseConnection.php on line 863.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2355): CodeIgniter\Database\BaseConnection->query('INSERT INTO `transaksi_detail` (`id_nota`, `id_item`, `jumlah`, `harga_satuan`, `subtotal`) VALUES (:id_nota:, :id_item:, :jumlah:, :harga_satuan:, :subtotal:)', [...], false)
+ 2 APPPATH\Controllers\Dashboard.php(100): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->simpan_pengeluaran()
+ 4 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 5 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 23:54:36 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Column 'id_item' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `transaksi_detail` (`id_nota`, `id_item`, `jumlah`, `harga_satuan`, `subtotal`) VALUES (3, NULL, \'1\', \'3000000\', 3000000)')
+ 2 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `transaksi_detail` (`id_nota`, `id_item`, `jumlah`, `harga_satuan`, `subtotal`) VALUES (3, NULL, \'1\', \'3000000\', 3000000)')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2355): CodeIgniter\Database\BaseConnection->query('INSERT INTO `transaksi_detail` (`id_nota`, `id_item`, `jumlah`, `harga_satuan`, `subtotal`) VALUES (:id_nota:, :id_item:, :jumlah:, :harga_satuan:, :subtotal:)', [...], false)
+ 4 APPPATH\Controllers\Dashboard.php(100): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->simpan_pengeluaran()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+CRITICAL - 2026-10-21 23:54:36 --> [Caused by] mysqli_sql_exception: Column 'id_item' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `transaksi_detail` (`id_nota`, `id_item`, `jumlah`, `harga_satuan`, `subtotal`) VALUES (3, NULL, \'1\', \'3000000\', 3000000)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `transaksi_detail` (`id_nota`, `id_item`, `jumlah`, `harga_satuan`, `subtotal`) VALUES (3, NULL, \'1\', \'3000000\', 3000000)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `transaksi_detail` (`id_nota`, `id_item`, `jumlah`, `harga_satuan`, `subtotal`) VALUES (3, NULL, \'1\', \'3000000\', 3000000)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2355): CodeIgniter\Database\BaseConnection->query('INSERT INTO `transaksi_detail` (`id_nota`, `id_item`, `jumlah`, `harga_satuan`, `subtotal`) VALUES (:id_nota:, :id_item:, :jumlah:, :harga_satuan:, :subtotal:)', [...], false)
+ 5 APPPATH\Controllers\Dashboard.php(100): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dashboard->simpan_pengeluaran()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\project-ci4\\codeigniter4-framework-67ead89\\public\\index.php')
+DEBUG - 2026-10-21 23:59:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 23:59:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 23:59:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 23:59:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 23:59:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 23:59:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-10-21 23:59:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
